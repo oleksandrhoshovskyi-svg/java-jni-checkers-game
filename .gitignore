@@ -1,0 +1,28 @@
+# IntelliJ IDEA
+.idea/
+out/
+*.iml
+*.class
+
+# CLion / CMake
+cmake-build-debug/
+cmake-build-release/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+build.ninja
+.ninja_deps
+.ninja_log
+
+# Compiled binaries
+*.exe
+*.dll
+*.dll.a
+*.so
+*.dylib
+*.o
+*.obj
+
+# OS files
+.DS_Store
+Thumbs.db
